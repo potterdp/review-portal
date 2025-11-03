@@ -74,7 +74,8 @@ function App() {
           row.q2_score !== null &&
           row.q3_score !== null &&
           row.q4_score !== null &&
-          row.q5_score !== null
+          row.q5_score !== null &&
+          row.overall_score !== null
       )
       .map((row) => row.applicant_id);
 
@@ -105,7 +106,7 @@ function App() {
   if (!session) {
     return (
       <div style={{ padding: 20, maxWidth: 400, margin: "0 auto" }}>
-        <h2>Scholarship Review Portal</h2>
+        <h2>Math Excellence Scholarship Review Portal</h2>
         <input
           type="email"
           placeholder="your.email@collin.edu"

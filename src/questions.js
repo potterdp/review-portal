@@ -6,4 +6,5 @@ export const QUESTIONS = {
   q3_score: "Share about a mathematician (eg. professor, scientist, family member, etc.) who inspires you and why:",
   q4_score: "Describe a time when you worked collaboratively on a math project with others. What was your role, and what did you learn from the experience:",
   q5_score: "Describe any professional/volunteer organizations you are involved, as well as your leadership roles:",
+  overall_score: "Overall quality of the submission",
 };

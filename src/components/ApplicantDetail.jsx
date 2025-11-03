@@ -15,6 +15,7 @@ function ApplicantDetail({ applicants, index, onBack, onNext, onPrevious }) {
     q3_score: null,
     q4_score: null,
     q5_score: null,
+    overall_score: null,
   });
   const [saving, setSaving] = useState(false);
   const [loaded, setLoaded] = useState(false);
@@ -41,6 +42,7 @@ function ApplicantDetail({ applicants, index, onBack, onNext, onPrevious }) {
       q3_score: null,
       q4_score: null,
       q5_score: null,
+      overall_score: null,
     });
     setLoaded(false);
   }, [applicant.encrypted_cwid]);
@@ -51,7 +53,7 @@ function ApplicantDetail({ applicants, index, onBack, onNext, onPrevious }) {
 
     supabase
       .from("scores")
-      .select("q1_score, q2_score, q3_score, q4_score, q5_score")
+      .select("q1_score, q2_score, q3_score, q4_score, q5_score, overall_score")
       .eq("reviewer_id", reviewerId)
       .eq("applicant_id", applicant.encrypted_cwid)
       .maybeSingle()

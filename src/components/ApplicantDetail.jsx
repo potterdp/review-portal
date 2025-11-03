@@ -110,9 +110,13 @@ function ApplicantDetail({ applicants, index, onBack, onNext, onPrevious }) {
           <p>
             <strong>{idx + 1}. {prompt}</strong>
           </p>
-          <p style={{ whiteSpace: "pre-wrap" }}>
-            {applicant[key.replace("_score", "")] || "No response provided."}
-          </p>
+         {/* Only show applicant response if it exists AND 
+                this is not the overall_score question */}
+          {key !== "overall_score" && (
+            <p style={{ whiteSpace: "pre-wrap" }}>
+              {applicant[key.replace("_score", "")] || "No response provided."}
+            </p>
+          )}
 
           {/* Score selection: 0 to 5 */}
           <div>
